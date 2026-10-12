@@ -1,7 +1,7 @@
 uid: '019fee84-7b0e-7289-9311-8a8a49abf8c3'
 title: 'Write the Docs Australia 2026'
-start: '2026-12-03T00:00:00+11:00'
-allDay: true
+start: '2026-12-03T09:15:00+11:00'
+end: '2026-12-04T16:05:00+11:00'
 group: 'write-the-docs-australia'
 topics: ['documentation', 'developer-tools', 'software-engineering']
 eventType: 'conference'
@@ -11,6 +11,6 @@ venue: 'treasury-theatre-east-melbourne'
 url: 'https://www.writethedocs.org/conf/australia/2026/'
 cfpDeadline: '2026-09-18T23:59:00+10:00'
 cfpUrl: 'https://pretalx.com/wtd-australia-2026/cfp'
-rsvpNote: 'Runs 3–4 December. Tickets are on sale; opportunity grants for tickets and attendance costs are open until 2 October 2026.'
-revision: 1
-updated: '2026-09-16'
+rsvpNote: 'Runs 3–4 December. In-person and virtual tickets are on sale. Doors open at 08:30 AEDT on 3 December.'
+revision: 2
+updated: '2026-10-12'

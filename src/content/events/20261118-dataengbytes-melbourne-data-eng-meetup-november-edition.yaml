@@ -7,4 +7,6 @@ eventType: 'meetup'
 paid: false
 format: 'in-person'
 url: 'https://dataengbytes.com/meetup/melbourne-data-eng-november-2026'
-rsvpNote: 'Registration is free and guarantees a seat; the venue is to be announced.'
+rsvpNote: 'Rescheduled to 10 November at AustralianSuper; time TBC. The displayed start is outdated. Register through Connect to guarantee a seat.'
+revision: 1
+updated: '2026-10-12'

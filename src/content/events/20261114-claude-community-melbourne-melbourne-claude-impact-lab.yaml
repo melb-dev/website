@@ -1,7 +1,7 @@
 uid: '01a11912-57ac-7143-9acc-fabd8af53554'
 title: 'Melbourne | Claude Impact Lab'
-start: '2026-10-10T09:00:00+11:00'
-end: '2026-10-10T16:00:00+11:00'
+start: '2026-11-14T09:00:00+11:00'
+end: '2026-11-14T16:00:00+11:00'
 group: 'claude-community-melbourne'
 topics:
   - 'ai'
@@ -12,3 +12,5 @@ format: 'in-person'
 venue: 'private-venue-richmond'
 url: 'https://luma.com/claude-ggvx'
 rsvpNote: 'Free registration requires organiser approval. Hosted at Inspire9 in Richmond; the full address is shared with approved attendees.'
+revision: 1
+updated: '2026-10-12'

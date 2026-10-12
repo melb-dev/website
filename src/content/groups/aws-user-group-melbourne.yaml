@@ -7,5 +7,5 @@ eventTypes: ['meetup']
 websiteUrl: 'https://melb.awsug.org.au/'
 eventsUrl: 'https://www.meetup.com/aws-aus/events/'
 location: 'Melbourne'
-eventsFetchedAt: '2026-10-08T01:11:50.208Z'
+eventsFetchedAt: '2026-10-12T00:46:33.424Z'
 communityFirst: false

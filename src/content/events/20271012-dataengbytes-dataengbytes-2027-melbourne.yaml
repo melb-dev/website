@@ -8,6 +8,6 @@ eventType: 'conference'
 paid: true
 format: 'in-person'
 url: 'https://dataengbytes.com/2027/melbourne'
-rsvpNote: 'Tickets are on sale from A$199; the Melbourne venue is to be announced.'
-revision: 1
-updated: '2026-10-08'
+rsvpNote: 'Tickets are on sale from A$245 (full price A$350); the Melbourne venue is to be announced.'
+revision: 2
+updated: '2026-10-12'

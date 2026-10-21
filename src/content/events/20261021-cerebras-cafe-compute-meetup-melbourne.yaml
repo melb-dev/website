@@ -10,8 +10,8 @@ topics:
 eventType: 'meetup'
 paid: false
 format: 'in-person'
-venue: 'private-venue-melbourne-cbd'
+venue: 'block-collins-street'
 url: 'https://luma.com/ccmelbourne'
-rsvpNote: 'Registration requires approval; the exact venue is provided to approved guests.'
-revision: 1
-updated: '2026-10-05'
+rsvpNote: 'Registration requires approval; the listing is shown as sold out. Bring a laptop.'
+revision: 2
+updated: '2026-10-21'

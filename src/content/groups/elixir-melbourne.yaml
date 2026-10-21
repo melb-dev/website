@@ -7,5 +7,5 @@ eventTypes: ['meetup']
 websiteUrl: 'https://www.meetup.com/elixir-melbourne/'
 eventsUrl: 'https://www.meetup.com/elixir-melbourne/events/'
 location: 'Melbourne'
-eventsFetchedAt: '2026-10-12T00:46:35.927Z'
+eventsFetchedAt: '2026-10-21T06:12:23.734Z'
 communityFirst: true

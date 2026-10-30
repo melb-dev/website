@@ -7,5 +7,5 @@ eventTypes: ['meetup']
 websiteUrl: 'https://claude.com/community'
 eventsUrl: 'https://luma.com/claudecommunity'
 location: 'Melbourne'
-eventsFetchedAt: '2026-10-21T06:12:25.916Z'
+eventsFetchedAt: '2026-10-30T01:07:27.881Z'
 communityFirst: false

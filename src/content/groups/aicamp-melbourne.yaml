@@ -7,5 +7,5 @@ eventTypes: ['meetup']
 websiteUrl: 'https://www.aicamp.ai/'
 eventsUrl: 'https://www.aicamp.ai/event/eventsquery?city=Australia-Melbourne'
 location: 'Melbourne'
-eventsFetchedAt: '2026-10-21T06:11:38.066Z'
+eventsFetchedAt: '2026-10-30T01:06:52.000Z'
 communityFirst: false

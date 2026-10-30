@@ -1,0 +1,11 @@
+uid: '01a18a63-b91d-71df-98fc-dd8f1b5dfb97'
+name: 'Neo4j'
+summary: 'The graph database company runs hands-on workshops on knowledge graphs, GraphRAG, and agentic AI with cloud partners.'
+description: 'Neo4j runs hands-on workshops for developers, data engineers, and data scientists on building generative AI applications with knowledge graphs, GraphRAG, and agentic AI patterns, often with cloud partners such as AWS. Its Australian workshops are listed through AICamp; only its Melbourne events are included here.'
+topics: ['ai', 'databases-storage']
+eventTypes: ['meetup']
+websiteUrl: 'https://neo4j.com'
+eventsUrl: 'https://www.aicamp.ai/event/eventsquery?organizer=Neo4j'
+location: 'Melbourne'
+eventsFetchedAt: '2026-10-30T01:19:13.000Z'
+communityFirst: false

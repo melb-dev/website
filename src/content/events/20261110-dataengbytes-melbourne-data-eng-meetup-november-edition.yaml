@@ -1,0 +1,14 @@
+uid: '01a0eb0d-48e3-776b-ae4f-fb344530abf1'
+title: 'Melbourne Data Eng meetup, November Edition'
+start: '2026-11-10T17:30:00+11:00'
+end: '2026-11-10T19:30:00+11:00'
+group: 'dataengbytes'
+topics: ['data-engineering', 'ai', 'backend', 'software-engineering']
+eventType: 'meetup'
+paid: false
+format: 'in-person'
+venue: 'australiansuper-lonsdale-street'
+url: 'https://dataengbytes.com/meetup/melbourne-data-eng-november-2026'
+rsvpNote: 'Free. Register through Connect on the DataEngBytes page to guarantee a seat; Meetup.com RSVPs do not hold a spot.'
+revision: 2
+updated: '2026-10-30'

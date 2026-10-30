@@ -1,0 +1,16 @@
+uid: '01a18a5a-b672-71dc-94a1-f2eb88f88e34'
+title: '[Melbourne] AI Workshop with Neo4j and AWS - knowledge graphs'
+start: '2026-11-13T12:30:00+11:00'
+end: '2026-11-13T17:30:00+11:00'
+group: 'neo4j'
+topics:
+  - 'ai'
+  - 'ai-agents'
+  - 'databases-storage'
+  - 'cloud'
+eventType: 'meetup'
+paid: false
+format: 'in-person'
+venue: 'amazon-mel12-collins-street'
+url: 'https://www.aicamp.ai/event/eventdetails/W2026111220'
+rsvpNote: 'Hands-on half-day workshop; bring a laptop whose browser can access the AWS Console.'

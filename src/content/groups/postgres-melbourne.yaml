@@ -7,5 +7,5 @@ eventTypes: ['meetup']
 websiteUrl: 'https://www.meetup.com/melpug/'
 eventsUrl: 'https://www.meetup.com/melpug/events/'
 location: 'Melbourne'
-eventsFetchedAt: '2026-10-21T06:12:18.746Z'
+eventsFetchedAt: '2026-10-30T01:07:13.947Z'
 communityFirst: true

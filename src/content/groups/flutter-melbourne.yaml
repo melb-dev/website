@@ -7,5 +7,5 @@ eventTypes: ['meetup']
 websiteUrl: 'https://www.meetup.com/flutter-melbourne/'
 eventsUrl: 'https://www.meetup.com/flutter-melbourne/events/'
 location: 'Melbourne'
-eventsFetchedAt: '2026-10-21T06:12:11.456Z'
+eventsFetchedAt: '2026-10-30T01:06:49.311Z'
 communityFirst: true

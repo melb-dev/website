@@ -1,0 +1,11 @@
+uid: '01a18a58-e778-76fd-837b-193d55a65228'
+name: 'Build Australia'
+summary: 'A movement of builders, creatives, and optimistic Australians working to reignite Australian industry, creativity, and ambition.'
+description: 'Build Australia hosts regular freeform meetups and other events that bring together builders, creatives, and optimistic Australians. It runs events in several cities; only its Melbourne events are listed here.'
+topics: ['software-engineering']
+eventTypes: ['meetup']
+websiteUrl: 'https://buildaustralia.com'
+eventsUrl: 'https://luma.com/buildaustralia'
+location: 'Melbourne'
+eventsFetchedAt: '2026-10-30T01:07:24.000Z'
+communityFirst: false

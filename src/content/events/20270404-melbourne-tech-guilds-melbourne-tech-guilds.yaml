@@ -1,0 +1,13 @@
+uid: '01a1f258-ed4c-74a9-9731-9fbaa488fb1a'
+title: 'Melbourne Tech Guilds'
+start: '2027-04-04T12:30:00+10:00'
+end: '2027-04-04T15:30:00+10:00'
+group: 'melbourne-tech-guilds'
+topics:
+  ['systems-programming', 'ai', 'machine-learning', 'python', 'open-source', 'software-engineering']
+eventType: 'meetup'
+paid: false
+format: 'in-person'
+venue: 'library-at-the-dock-docklands'
+url: 'https://luma.com/kzhqe8i9'
+rsvpNote: 'Members only; registration approval is required.'

@@ -11,6 +11,7 @@ paid: false
 format: 'in-person'
 venue: 'private-venue-richmond'
 url: 'https://luma.com/claude-ggvx'
-rsvpNote: 'Free registration requires organiser approval. Hosted at Inspire9 in Richmond; the full address is shared with approved attendees.'
-revision: 1
-updated: '2026-10-12'
+rsvpNote: 'Postponed; new date to be announced (Luma currently lists 7 Feb 2027). Free registration requires organiser approval.'
+status: 'postponed'
+revision: 2
+updated: '2026-11-19'

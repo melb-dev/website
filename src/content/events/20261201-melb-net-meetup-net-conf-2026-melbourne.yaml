@@ -1,0 +1,12 @@
+uid: '01a1f258-ed4c-79d1-bcd6-d5626586b159'
+title: '.NET Conf 2026 Melbourne'
+start: '2026-12-01T17:30:00+11:00'
+end: '2026-12-01T20:30:00+11:00'
+group: 'melb-net-meetup'
+topics: ['dotnet', 'software-engineering']
+eventType: 'meetup'
+paid: false
+format: 'in-person'
+venue: 'arinco-collins-street'
+url: 'https://www.meetup.com/melb-net-meetup/events/317467920/'
+rsvpNote: 'Install .NET 11 and bring a laptop if you want to follow the live coding demos.'

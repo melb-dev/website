@@ -1,0 +1,13 @@
+uid: '01a1f258-ed4c-79d8-955a-ab4dc1cf2765'
+title: 'Melbourne Tech Guilds'
+start: '2027-11-07T12:30:00+11:00'
+end: '2027-11-07T15:30:00+11:00'
+group: 'melbourne-tech-guilds'
+topics:
+  ['systems-programming', 'ai', 'machine-learning', 'python', 'open-source', 'software-engineering']
+eventType: 'meetup'
+paid: false
+format: 'in-person'
+venue: 'library-at-the-dock-docklands'
+url: 'https://luma.com/aywuskuz'
+rsvpNote: 'Members only; registration approval is required.'

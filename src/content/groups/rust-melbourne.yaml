@@ -9,8 +9,8 @@ topics:
   - 'software-engineering'
 eventTypes:
   - 'meetup'
-websiteUrl: 'https://www.meetup.com/rust-melbourne/'
-eventsUrl: 'https://www.meetup.com/rust-melbourne/events/'
+websiteUrl: 'https://rustmelbourne.com/'
+eventsUrl: 'https://luma.com/rustmelbourne'
 location: 'Melbourne'
-eventsFetchedAt: '2026-11-19T05:44:13.141Z'
+eventsFetchedAt: '2026-11-30T02:56:07.000Z'
 communityFirst: true

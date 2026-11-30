@@ -1,7 +1,7 @@
 uid: '019f9427-1f33-7b3e-858f-e8459301ec90'
 title: 'Ruby Melbourne Meetup'
-start: '2026-11-26T17:30:00+11:00'
-end: '2026-11-26T20:30:00+11:00'
+start: '2026-11-26T17:40:00+11:00'
+end: '2026-11-26T20:40:00+11:00'
 group: 'ruby-melbourne'
 topics: ['ruby', 'web-development', 'open-source', 'software-engineering']
 eventType: 'meetup'
@@ -9,3 +9,5 @@ paid: false
 format: 'hybrid'
 venue: 'ferocia-collins-street'
 url: 'https://www.meetup.com/ruby-melbourne/events/313408468/'
+revision: 1
+updated: '2026-11-30'

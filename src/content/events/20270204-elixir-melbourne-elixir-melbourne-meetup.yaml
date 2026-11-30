@@ -8,4 +8,6 @@ eventType: 'meetup'
 paid: false
 format: 'in-person'
 venue: 'superapi-rialto'
-url: 'https://www.meetup.com/elixir-melbourne/events/znhlbvykcdbgb/'
+url: 'https://www.meetup.com/elixir-melbourne/events/317566577/'
+revision: 1
+updated: '2026-11-30'

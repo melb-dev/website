@@ -10,4 +10,6 @@ paid: true
 format: 'in-person'
 venue: 'melbourne-convention-and-exhibition-centre'
 url: 'https://www.testingtalks.com.au/upcoming-events/testing-talks-conference-2027-melbourne'
-rsvpNote: 'Conference tickets are A$400.'
+rsvpNote: 'Conference tickets are A$400 + GST.'
+revision: 1
+updated: '2026-12-07'
